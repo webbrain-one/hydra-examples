@@ -1,3 +1,6 @@
+
+</think>
+
 # An Introduction to Hydra
 
 ## What is Hydra
@@ -32,7 +35,7 @@ To start Hydra inside Atom, click _Packages_ in top menu bar. Under "atom-hydra"
 * Run `git clone https://github.com/ojack/hydra`
 * Run `cd hydra` to move into newly created hydra directory
 * Install dependencies by running `npm install`
-* Start local server by running `npm start`
+* Build the local bundle by running `npm run build`
 
 --------------
 
